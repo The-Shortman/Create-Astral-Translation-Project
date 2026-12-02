@@ -1,5 +1,8 @@
 {
   "achievement.ae2.Charger":"Produkcja shimmeru",
   "achievement.ae2.Fluix.desc":"Stwórz sproszkowany shimmer",
-  "tooltip.ae2.deepslate_quartz_ore":""
+  "achievement.ae2.GlassCable":"Shimmerowe Połączenie Energetyczne",
+  "block.ae2.deepslate_quartz_ore":"Księżycowa Kamienna Ruda Kwarcu Certusa",
+  "tooltip.ae2.deepslate_quartz_ore":"",
+  "tooltip.ae2.quartz_ore":"Znajduje się pod ziemią na Księżycu"
 }
