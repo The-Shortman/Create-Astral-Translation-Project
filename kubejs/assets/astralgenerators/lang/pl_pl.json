@@ -9,6 +9,8 @@
   "custommachinery.astralgenerators.fusion_reactor.text":"Reaktor Fuzyjny",
   "custommachinery.astralgenerators.particle_accelerator":"Sterownik Akceleratora Cząstek",
   "custommachinery.astralgenerators.particle_accelerator.text":"Akcelerator Cząstek",
+  "custommachinery.astralgenerators.solid_boiler":"Sterownik Kotła Stałego",
+  "custommachinery.astralgenerators.solid_boiler.text":"Kocioł Stały",
   "custommachinery.astralgenerators.steam_turbine":"Turbina Parowa",
   "custommachinery.astralgenerators.steam_turbine.text":"Generator Parowy",
   "fluid.astralgenerators.deuterium":"Deuter",
