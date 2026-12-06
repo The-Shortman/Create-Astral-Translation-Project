@@ -1,3 +1,13 @@
 {
-  "block.dbe.yellow_steel_wall": ""
+  "block.dbe.gray_steel_trapdoor":"Szara Klapa Żelazno Andezytowa",
+  "block.dbe.gray_steel_wall":"Szara Ściana Żelazno Andezytowa",
+  "block.dbe.green_gilded_steel_tank":"Złocony Zielony Zbiornik Żelazno Andezytowy",
+  "block.dbe.green_steel_plating":"Zielone Platerowanie Żelazno Andezytowe",
+  "block.dbe.green_steel_slab":"Zielona Płyta Żelazno Andezytowa",
+  "block.dbe.green_steel_stairs":"Zielone Schody Żelazno Andezytowe",
+  "block.dbe.green_steel_tank":"Zielony Zbiornik Żelazno Andezytowy",
+  "block.dbe.green_steel_trapdoor":"Zielona Klapa Żelazno Andezytowa",
+  "block.dbe.green_steel_wall":"Zielona Ściana Żelazno Andezytowa",
+  "block.dbe.light_blue_steel_wall":"Jasno Niebieska Ściana Żelazno Andezytowa",
+  "block.dbe.yellow_steel_wall":""
 }
